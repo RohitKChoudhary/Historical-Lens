@@ -1,0 +1,41 @@
+# --- Folders to Ignore ---
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+.venv/
+env/
+backend/venv/
+frontend/node_modules/
+
+# --- Data & Large Archives ---
+*.rar
+*.zip
+*.7z
+*.csv
+*.json
+*.parquet
+data/
+
+# --- Environment & Secrets ---
+.env
+*.env
+.env.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Database ---
+*.db
+*.sqlite3
+
+# --- IDE & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
